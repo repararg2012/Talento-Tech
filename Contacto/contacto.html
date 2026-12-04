@@ -1,43 +1,50 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contactos</title>
+    <link rel="stylesheet" href="../styles.css">
+    <title>Contacto</title>
     
 </head>
 
 <body>
     <header>
         <a href="../index.html">
-            <img src="../Sarmiento.png" alt="colectivos alternativos al tren" width="800" height="300">
+            <img src="../Images/Sarmiento.png" alt="colectivos alternativos al tren" width="800" height="300">
         </a>
     </header>
 
     <main>
-        <!-- Formulario de contacto -->
+                    <!-- Formulario de contacto -->
         <section>
-            <!-- Formulario de contacto -->            
+                      
+            <h2>Queremos saber de ti</h2>
+            <span>Dejanos un mensaje:</span>
+
+                    <!-- Formulario de contacto -->  
             <form action="submit.php" method="post">
-                <span>DEJA UN MENSAJE</span>
-                <h2>Queremos saber de ti</h2>
+                             
                 <div>
-                    
                     <input type="text" id="name" name="name" placeholder="Tu nombre" required>
                 </div>
+
                 <div>
-                    
                     <input type="email" id="email" name="email" placeholder="Correo electronico" required>
                 </div>
+
                 <div>
-                    
+                    <input type="text" id="asunto" name="asunto" placeholder="Asunto" required>
+                </div>
+
+                <div>
                     <textarea id="message" name="message" placeholder="Tu mensaje" required></textarea>
                 </div>
 
-                <button type="submit">Enviar</button>
+                <input type="submit" value="Enviar">
             </form>
-            <!-- Personas -->
+                    <!-- Personas -->
             <div class="people">
                 <div></div>
                 <div></div>
@@ -45,23 +52,22 @@
             </div>
 
         </section>
-        <!-- Mapa-->
+                    <!-- Mapa -->
         <section>
-
         </section>
-        <!--Newsletter-->
+                    <!-- Newsletter  -->
         <section>
-
         </section>
     </main>
 
     <footer>
-
+        <ul>
+            <li>
+                <a href="../index.html">Volver al inicio</a>
+            </li>
+        </ul>
     </footer>
 
-    <ul>
-        <li><a href="../index.html">Volver al inicio</a></li>
-    </ul>
 </body>
 
 </html>
